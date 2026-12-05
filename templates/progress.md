@@ -1,5 +1,7 @@
 # Problem title / 题目
 
+<!-- For a platform problem, link its full ID to the original statement here and in both index tables. 平台命题请在此处及中英文索引中填写完整命题名（ID）并链接到原题面。 -->
+
 ## Question / 问题
 
 <!-- State the question and its assumptions. 写明问题和假设。 -->
