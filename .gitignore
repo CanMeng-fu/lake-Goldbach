@@ -1,0 +1,9 @@
+# Private local Agent state: never commit
+.agent-local/
+
+# Python runtime files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.DS_Store
